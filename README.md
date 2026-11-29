@@ -2,6 +2,9 @@
 
 A React + TypeScript + Vite floor-staff console for managing class waitlists and triggering mock Twilio SMS notifications for the next student in line, designed with strict accessibility, XSS sanitization, and slow-3G resilience.
 
+# link Demo Link 
+https://class-waitlist-sms-9r6c.vercel.app/
+
 ## Features
 
 - **Class Directory & Instant Search:** Filter seeded classes by class name or instructor with `"No data found"` empty-state handling.
