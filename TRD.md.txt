@@ -1,0 +1,91 @@
+Slack Message / Context:
+
+> *"Hey team, the client reached out to us today. Currently, their staff is managing class waitlist sms notification job (twilio mock) using manual paper systems and Excel sheets, which is causing massive data loss and operational slowdowns. They need us to build a digital Class Waitlist SMS Notification Job (Twilio Mock) that their floor staff can pull up easily. Please take point on this ticket. Focus on getting the core logic working first, and make sure we handle edge cases properly so it doesn't crash if they have a spotty internet connection."*
+
+Technical Requirements Document (TRD)
+Technical Requirements
+
+1. Agile User Stories (The "Happy Path")
+•
+As a user, I want to be able to access the Class Waitlist SMS Notification Job (Twilio Mock) interface clearly so I can accomplish my primary task.
+•
+As a user, I want the system to respond immediately to my inputs without long loading screens.
+•
+As a manager, I want the data to be structured consistently so I can rely on the outputs.
+
+2. The "Unhappy Path" (Edge Case Handling)
+Real engineering focuses on what happens when things break. Your implementation MUST handle the following failure states:
+
+•
+Empty States: If a list or search result is empty, do not show a blank screen. Display a user-friendly "No data found" message.
+•
+Bad Connectivity: Assume the user might be on a slow 3G connection. Ensure there is a visual loading indicator during any asynchronous operations.
+•
+Invalid Inputs: If the user attempts to submit a form with missing or malformed data, prevent the submission and highlight the offending fields in red.
+
+3. Non-Functional Requirements (NFRs)
+Enterprise applications must adhere to strict quality standards before they can be merged.
+
+•
+Accessibility (a11y): You must achieve a 100% Lighthouse accessibility score. All interactive elements (buttons, inputs) must have appropriate ARIA labels and be keyboard navigable.
+•
+Telemetry Simulation: Add a simulated analytics ping. Log a specific message to the console (e.g., [Analytics] User interacted with Class Waitlist SMS Notification Job (Twilio Mock)) whenever a primary action is completed.
+•
+Security: Sanitize all text inputs against XSS injection before storing them in state.
+
+4. Technical Implementation Notes
+•
+Tech Stack: Database Schema (Capstone 1)
+•
+Constraint: Draft the definitive database schema (ERD) and outline the API contracts. No feature code yet—just architectural planning.
+•
+Design Handoff: Adhere strictly to a clean, monochromatic corporate design system. Do not introduce rogue hex colors. Maintain consistent padding (e.g., 16px/32px steps).
+
+---
+
+
+Vibe Coding Workflow
+
+This project is a strict exercise in AI-Assisted Software Engineering (Vibe Coding). You are expected to act as the Product Manager for the Antigravity AI assistant.
+
+
+Step 1: Test-Driven Development (TDD) via AI
+Do not ask the AI to write the final code immediately.
+
+1.
+Feed the Acceptance Criteria and NFRs above to Antigravity.
+2.
+Instruct the AI to write the test suite first (using Jest or Vitest) to verify these criteria.
+3.
+Once the tests are written (and failing), instruct the AI to write the actual implementation to make the tests pass.
+
+Step 2: The Iterative Loop
+•
+If the AI hallucinates or breaks the UI, do not manually rewrite the code. Paste the error into the chat and say, *"That approach caused an error. Let's revert and try a different method."*
+•
+Verify the code against the "Unhappy Path" requirements manually in the browser preview.
+
+Step 3: Prompt Traceability (The PROMPTS.md Log)
+The code is only half of the deliverable. Your ability to engineer prompts is what is actually being evaluated.
+
+•
+You must create a PROMPTS.md file in the root of your repository.
+•
+Document the exact sequence of prompts you used to successfully guide Antigravity to the final solution.
+
+---
+
+
+Definition of Done (DoD) Checklist
+Before submitting your Pull Request (PR) or Deployment URL, verify the following:
+
+•
+[ ] Code compiles and runs successfully without fatal errors.
+•
+[ ] Passes Linting (Zero ESLint warnings, no unused imports).
+•
+[ ] Matches all Happy and Unhappy Path Acceptance Criteria.
+•
+[ ] The PROMPTS.md file is included in the root directory.
+•
+[ ] No real API keys or sensitive PII are hardcoded in the source.
